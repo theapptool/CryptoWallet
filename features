@@ -1,0 +1,31 @@
+CRYPTO WALLET Features:
+
+Create wallet
+**testnet or livenet
+
+Show wallet info
+**balance in crypto & USD
+**private & public keys
+**derivation strategy, address type etc
+
+Send transaction
+**scan QRCode address
+**choose BTC fee
+**show calculated fee
+
+Generate address
+**show QRCode address
+
+List all addresses
+**explore address transactions
+
+Transactions history
+**sent & received
+
+Backup wallet
+**using mnemonic
+**export as JSON
+
+Restore wallet
+**using mnemonic
+**import from JSON
